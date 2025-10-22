@@ -17,7 +17,7 @@ Players select characters, take turns using moves, and manage charge and status 
 
 - [Game Overview](Game-Overview)
 - [Project Structure](Project-Structure)
-- [Characters & Configuration](Characters-and-Configuration)
+- [Configuration](Configuration)
 - [Battle System](Battle-System)
 - [Attack Roll System](Attack-Roll-System)
 - [Charge System](Charge-System)
@@ -57,23 +57,6 @@ Players select characters, take turns using moves, and manage charge and status 
 3. **Controls:**
    - Navigate menus: Arrow Keys  
    - Select / Confirm: Enter  
-
----
-
-## Future Wiki Pages
-
-You’ll find more details in these upcoming sections:
-
-- [Game Overview](Game-Overview): gameplay flow and main loop  
-- [Project Structure](Project-Structure): code organization  
-- [Characters & Configuration](Characters-and-Configuration): move and character data  
-- [Battle System](Battle-System): turn logic and combat formulae  
-- [Attack Roll System](Attack-Roll-System): randomness and roll outcomes  
-- [Charge System](Charge-System): special move mechanics  
-- [Status Effects](Status-Effects): buffs, debuffs, and conditions  
-- [Audio](Audio): sound hooks and file references  
-- [Parameters Menu](Parameters-Menu): in-game settings  
-- [Technical Requirements](Technical-Requirements): environment and libraries  
 
 ---
 
